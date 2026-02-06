@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+
+@font-face {
+    font-family: "fingerpaintregular";
+    src:
+        url("fonts/FingerPaint-Regular.woff") format("woff2"),
+        url("fonts/FingerPaint-Regular.woff2") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+h1 {
+    color: blue;
+}
+
+.left-side {
+    background-image: url(imgs/mountain2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50% 20%;
+
+    background-origin: border-box;
+    width: 35%;
+    min-height: 100vh;
+    position: relative;
+}
+
+.logo {
+    background-color: rgba(0, 0, 0, 0.607);
+    height: 8rem;
+    width: 100%;
+    position: absolute;
+    top: 25%;
+}
+
+
+.logo-text {
+    font-size: 4rem;
+    color: beige;
+    font-family: "fingerpaintregular", serif;
+    background: linear-gradient(to right, #e8e8e8,
+            #fff1e8, #d3d2d2, #ffffff);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    display: inline-block;
+    width: 100%;
+}
