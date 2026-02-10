@@ -8,13 +8,18 @@
     <link rel="stylesheet" type="" href="style.css">
 </head>
 
+
 <body>
+    <div class="bg-blur">
+
+    </div>
+
     <div class="left-side">
         <div class="logo flex-center">
-            <div class="logo-text">Borkab</div>
+            <div class="logo-text" aria-readonly="true">Borkab</div>
             <svg version="1.1" id="mountain" xmlns="http://www.w3.org/2000/svg"
                 xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" xml:space="preserve" fill="#000000"
-                width="100" height="100">
+                width="4em" height="4em">
                 <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                 <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                 <g id="SVGRepo_iconCarrier">
@@ -39,37 +44,56 @@
     </div>
 
     <div class="right-side">
-        <div class="top">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero reprehenderit iure, saepe, tempora dolorem
-                pariatur nisi eos, veniam blanditiis veritatis nobis! A aperiam quas aliquam doloremque officia quaerat
-                nesciunt voluptatum.
-            </p>
-            <p>yap yap yap yap</p>
+        <div class="top flex-center">
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero reprehenderit iure, saepe, tempora
+                    dolorem
+                    pariatur nisi eos, veniam blanditiis veritatis nobis! A aperiam quas aliquam doloremque officia
+                    quaerat
+                    nesciunt voluptatum.
+                </p>
+                <p>Yap yap yap yap yap <b><em>yap</em></b> yap yap.</p>
+            </div>
         </div>
-        <div class="mid">
-            <form action="">
-                <h2>yap yap</h2>
+        <div class="mid flex-center">
+            <form action="" id="form1">
+                <h2>Let's do this!</h2>
                 <section>
-                    <label for="user-first">First Name</label>
-                    <input type="text" name="user_first" id="user-first">
-                    <label for="user-last">Last Name</label>
-                    <input type="text" name="user_last" id="user-last">
+                    <div>
+                        <label for="user-first">First Name</label>
+                        <input type="text" name="user_first" id="user-first" required>
+                    </div>
+                    <div>
+                        <label for="user-last">Last Name</label>
+                        <input type="text" name="user_last" id="user-last" required>
+                    </div>
                 </section>
                 <section>
-                    <label for="user-mail">Email</label>
-                    <input type="email" name="user_mail" id="user-mail">
-                    <label for="user-phone">Phone Number</label>
-                    <input type="number" name="user_phone" id="user-phone">
+                    <div>
+                        <label for="user-mail">Email</label>
+                        <input type="email" name="user_mail" id="user-mail" required>
+                    </div>
+                    <div>
+                        <label for="user-phone">Phone Number</label>
+                        <input type="number" name="user_phone" id="user-phone" required>
+                    </div>
                 </section>
                 <section>
-                    <label for="user-pass">Password</label>
-                    <input type="password" name="user_pass" id="user-pass">
-                    <label for="user-confirmed">Conifrm Password</label>
-                    <input type="password" name="user_confirmed" id="user-confirmed">
+                    <div>
+                        <label for="user-pass">Password</label>
+                        <input type="password" name="user_pass" id="user-pass" required>
+                    </div>
+                    <div>
+                        <label for="user-confirmed">Conifrm Password</label>
+                        <input type="password" name="user_confirmed" id="user-confirmed" required>
+                    </div>
                 </section>
             </form>
         </div>
-        <div class="bot"></div>
+        <div class="bot">
+            <button type="submit" form="form1">Create Account</button>
+            <p>Already have an account? <a href="www.google.com">Log in</a></p>
+        </div>
     </div>
 </body>
 
